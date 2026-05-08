@@ -1,0 +1,980 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Male Fertility Hub | React Native MVP Proposal</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav>
+      <div class="nav-brand">The Male Fertility Hub — MVP Proposal</div>
+      <ul class="nav-links">
+        <li><a href="#understanding">Understanding</a></li>
+        <li><a href="#prototype">Prototype</a></li>
+        <li><a href="#roadmap">Roadmap</a></li>
+        <li><a href="#architecture">Architecture</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#closing">Closing</a></li>
+      </ul>
+    </nav>
+
+    <!-- COVER -->
+    <div id="cover">
+      <div class="cover-bg"></div>
+      <div class="cover-grid"></div>
+      <div class="cover-tag fade-up">
+        Phase 1 Build Proposal · React Native Community Platform
+      </div>
+      <h1 class="cover-title fade-up delay-1">
+        The Male<br /><em>Fertility Hub</em>
+      </h1>
+      <p class="cover-sub fade-up delay-2">
+        A safe, scalable, emotionally intelligent community platform for modern
+        fertility support.
+      </p>
+      <div class="cover-divider fade-up delay-3"></div>
+      <div class="cover-badge fade-up delay-3">
+        MVP crafted by <span>Vernon.O Garra</span> for
+        <span>Shaun Greenaway</span> &amp; <span>Ciaran Hannington</span>
+      </div>
+
+      <div class="founders-strip fade-up delay-4">
+        <div class="founder-item">
+          <img class="founder-avatar" src="https://img.magnific.com/free-photo/close-up-portrait-curly-handsome-european-male_176532-8133.jpg?semt=ais_hybrid&w=740&q=80"/>
+          <div class="founder-info">
+            <div class="founder-name">Shaun Greenaway</div>
+            <div class="founder-role">
+              Male Fertility Coach · Founder, Knackered Knackers
+            </div>
+          </div>
+        </div>
+        <div class="founders-sep"></div>
+        <div class="founder-item">
+          <img class="founder-avatar" src="https://img.magnific.com/free-photo/close-up-portrait-curly-handsome-european-male_176532-8133.jpg?semt=ais_hybrid&w=740&q=80"/>
+          <div class="founder-info">
+            <div class="founder-name">Ciaran Hannington</div>
+            <div class="founder-role">
+              Male Fertility PT · Founder, Humanity Health &amp; Fitness
+            </div>
+          </div>
+        </div>
+        <div class="founders-sep"></div>
+        <div class="founder-item">
+          <img class="founder-avatar" src="https://img.magnific.com/free-photo/close-up-portrait-curly-handsome-european-male_176532-8133.jpg?semt=ais_hybrid&w=740&q=80"/>
+          <div class="founder-info">
+            <div class="founder-name">Vernon.O Garra</div>
+            <div class="founder-role">Product Lead · MVP Architect</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- UNDERSTANDING -->
+    <section id="understanding">
+      <div class="section-label">01 — Product Understanding</div>
+      <h2 class="section-title">This is not just <em>another app.</em></h2>
+      <p class="text-body">
+        Male infertility affects 1 in 7 couples globally — yet the emotional
+        weight falls almost entirely in silence. No community. No safe space. No
+        peer who truly gets it. What Shaun and Ciaran are building is not a
+        feature set. It is an infrastructure of trust, designed for men
+        navigating one of the most emotionally isolating experiences of their
+        lives.
+      </p>
+
+      <div class="understanding-grid">
+        <div class="insight-card">
+          <div class="insight-icon">🔒</div>
+          <h3>Privacy-First by Design</h3>
+          <p>
+            Men discussing fertility need radical privacy. Every architectural
+            decision — from EU-West data storage to anonymous posting options —
+            must be engineered around trust and discretion.
+          </p>
+        </div>
+        <div class="insight-card">
+          <div class="insight-icon">🤝</div>
+          <h3>Community as Therapy</h3>
+          <p>
+            The forum and groups aren't features — they are the core therapeutic
+            mechanism. Peer connection, moderated safely, is often more powerful
+            than clinical advice alone.
+          </p>
+        </div>
+        <div class="insight-card">
+          <div class="insight-icon">🎙️</div>
+          <h3>Podcast as Authority</h3>
+          <p>
+            The Male Fertility Podcast, co-hosted by Shaun and Ciaran, is
+            already the community's trusted voice. The app must amplify this
+            relationship — integrating content seamlessly and deepening listener
+            loyalty.
+          </p>
+        </div>
+        <div class="insight-card">
+          <div class="insight-icon">🌱</div>
+          <h3>Emotional UX, Always</h3>
+          <p>
+            Every tap, every screen, every notification should feel calm,
+            supportive and considered. The product tone must match the emotional
+            reality of its users — never clinical, never cold.
+          </p>
+        </div>
+      </div>
+
+      <div class="quote-block">
+        <p>
+          Building a trusted digital support ecosystem is not about shipping
+          features on time. It is about creating a space where men feel safe
+          enough to speak, connect, and heal together.
+        </p>
+        <div class="quote-attr">— PRODUCT PHILOSOPHY · VERNON.O GARRA</div>
+      </div>
+    </section>
+
+    <!-- PROTOTYPE REVIEW -->
+    <div class="section-dark">
+      <div class="section-dark-inner" id="prototype">
+        <div class="section-label">02 — Prototype Audit</div>
+        <h2 class="section-title">Current Prototype <em>Review</em></h2>
+        <p>
+          We reviewed the existing prototype thoroughly. The foundation is solid
+          — navigation structure is clear, information architecture is logically
+          sequenced, and the core user flows are understandable. Here is our
+          honest assessment:
+        </p>
+
+        <a
+          href="https://69fde7226a29d0c823e08123--creative-bombolone-d77e05.netlify.app/"
+          class="prototype-url"
+          target="_blank"
+        >
+          🔗 69fde7226a29d0c823e08123--creative-bombolone-d77e05.netlify.app
+        </a>
+
+        <div class="audit-grid">
+          <div class="audit-card good">
+            <h4>✓ Strengths</h4>
+            <ul>
+              <li>Navigation structure is well-thought-out</li>
+              <li>Core user flows are understandable</li>
+              <li>Information architecture direction is correct</li>
+              <li>Section hierarchy makes intuitive sense</li>
+              <li>Content categories are well-defined</li>
+            </ul>
+          </div>
+          <div class="audit-card improve">
+            <h4>↑ Recommended Improvements</h4>
+            <ul>
+              <li>Visual hierarchy needs refinement</li>
+              <li>Typography needs emotional warmth</li>
+              <li>Onboarding flow needs gentler pacing</li>
+              <li>Spacing and breathing room throughout</li>
+              <li>Trust-focused UI micro-copy</li>
+              <li>Content discovery optimization</li>
+              <li>Accessibility contrast improvements</li>
+              <li>Community engagement touch-points</li>
+              <li>Calmer color palette alignment</li>
+              <li>Scalable design system foundation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCT STRATEGY / ARCHITECTURE -->
+    <section id="architecture">
+      <div class="section-label">03 — Product Strategy</div>
+      <h2 class="section-title">Feature <em>Architecture</em></h2>
+      <p class="text-body">
+        The database and architecture are designed to be future-ready from day
+        one. Phase 1 delivers the complete MVP. The underlying structure
+        supports everything that follows without migration pain.
+      </p>
+
+      <div class="arch-container">
+        <div class="arch-phase">
+          <div class="arch-phase-label">Phase 1 — MVP Core (8 Weeks)</div>
+          <div class="feature-grid">
+            <div class="feature-pill">
+              <span class="icon">👥</span> Community
+            </div>
+            <div class="feature-pill">
+              <span class="icon">💬</span> Real-time Chat
+            </div>
+            <div class="feature-pill"><span class="icon">📅</span> Events</div>
+            <div class="feature-pill"><span class="icon">🎙️</span> Podcast</div>
+            <div class="feature-pill"><span class="icon">📚</span> Library</div>
+            <div class="feature-pill">
+              <span class="icon">🔔</span> Notifications
+            </div>
+            <div class="feature-pill">
+              <span class="icon">🛡️</span> Admin Panel
+            </div>
+            <div class="feature-pill"><span class="icon">👤</span> Profile</div>
+            <div class="feature-pill">
+              <span class="icon">🔐</span> Auth + GDPR
+            </div>
+          </div>
+        </div>
+        <div class="arch-phase">
+          <div class="arch-phase-label">Future-Ready Structure (Post-MVP)</div>
+          <div class="feature-grid">
+            <div class="feature-pill future-pill">
+              <span class="icon">⭐</span> Premium Memberships
+            </div>
+            <div class="feature-pill future-pill">
+              <span class="icon">🧠</span> AI Recommendations
+            </div>
+            <div class="feature-pill future-pill">
+              <span class="icon">💌</span> Direct Messaging
+            </div>
+            <div class="feature-pill future-pill">
+              <span class="icon">👫</span> Couple Linking
+            </div>
+            <div class="feature-pill future-pill">
+              <span class="icon">📊</span> Advanced Analytics
+            </div>
+            <div class="feature-pill future-pill">
+              <span class="icon">🏥</span> Expert Systems
+            </div>
+            <div class="feature-pill future-pill">
+              <span class="icon">🎯</span> Habit Tracking
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TECH STACK -->
+      <div style="margin-top: 64px">
+        <div class="section-label">Technical Stack</div>
+        <h3
+          style="
+            font-family: &quot;Cormorant Garamond&quot;, serif;
+            font-size: 32px;
+            font-weight: 300;
+            color: var(--navy);
+            margin-bottom: 8px;
+          "
+        >
+          Production-Grade
+          <em style="font-style: italic; color: var(--blue-mid)"
+            >Architecture</em
+          >
+        </h3>
+        <div class="tech-grid">
+          <div class="tech-card">
+            <h3>Frontend</h3>
+            <div class="tech-item">
+              <div class="tech-dot"></div>
+              <div class="tech-text">
+                <strong>React Native</strong> — cross-platform iOS + Android
+              </div>
+            </div>
+            <div class="tech-item">
+              <div class="tech-dot"></div>
+              <div class="tech-text">
+                Scalable component architecture with reusable UI system
+              </div>
+            </div>
+            <div class="tech-item">
+              <div class="tech-dot"></div>
+              <div class="tech-text">
+                React Navigation + Expo managed workflow
+              </div>
+            </div>
+            <div class="tech-item">
+              <div class="tech-dot"></div>
+              <div class="tech-text">
+                Zustand for lightweight state management
+              </div>
+            </div>
+            <div class="tech-item">
+              <div class="tech-dot"></div>
+              <div class="tech-text">
+                Custom design token system for consistent UI
+              </div>
+            </div>
+          </div>
+          <div class="tech-card">
+            <h3>Backend</h3>
+            <div class="tech-item">
+              <div class="tech-dot"></div>
+              <div class="tech-text">
+                <strong>Supabase EU West</strong> for GDPR compliance
+              </div>
+            </div>
+            <div class="tech-item">
+              <div class="tech-dot"></div>
+              <div class="tech-text">
+                PostgreSQL with row-level security policies
+              </div>
+            </div>
+            <div class="tech-item">
+              <div class="tech-dot"></div>
+              <div class="tech-text">
+                Realtime subscriptions for live chat + feeds
+              </div>
+            </div>
+            <div class="tech-item">
+              <div class="tech-dot"></div>
+              <div class="tech-text">Edge Functions for business logic</div>
+            </div>
+            <div class="tech-item">
+              <div class="tech-dot"></div>
+              <div class="tech-text">Supabase Storage for media management</div>
+            </div>
+          </div>
+          <div class="tech-card">
+            <h3>Infrastructure</h3>
+            <div class="tech-item">
+              <div class="tech-dot"></div>
+              <div class="tech-text">
+                <strong>React Admin Panel</strong> for moderation
+              </div>
+            </div>
+            <div class="tech-item">
+              <div class="tech-dot"></div>
+              <div class="tech-text">
+                Sentry for crash monitoring + error tracking
+              </div>
+            </div>
+            <div class="tech-item">
+              <div class="tech-dot"></div>
+              <div class="tech-text">PostHog for product analytics</div>
+            </div>
+            <div class="tech-item">
+              <div class="tech-dot"></div>
+              <div class="tech-text">Expo EAS for CI/CD + OTA updates</div>
+            </div>
+            <div class="tech-item">
+              <div class="tech-dot"></div>
+              <div class="tech-text">
+                TestFlight + Play Console for staged rollouts
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <div class="section-dark">
+      <div class="section-dark-inner" id="roadmap">
+        <div class="section-label">04 — Delivery Timeline</div>
+        <h2 class="section-title">8-Week MVP <em>Roadmap</em></h2>
+        <p>
+          Each week has defined goals, deliverables, client review checkpoints,
+          and clear milestones.
+        </p>
+
+        <div class="roadmap-wrapper" style="margin-top: 48px">
+          <div class="week-card">
+            <div class="week-dot">
+              <span class="wnum">W1</span><span class="wlabel">WEEK</span>
+            </div>
+            <div class="week-content">
+              <h3>Discovery, Architecture &amp; Foundation</h3>
+              <div class="week-tasks">
+                <span class="task-tag be">Supabase Setup</span>
+                <span class="task-tag be">DB Schema</span>
+                <span class="task-tag ui">Design System</span>
+                <span class="task-tag ui">Wireframes</span>
+                <span class="task-tag review">Client Review</span>
+              </div>
+              <div class="week-deliverables">
+                Authentication flows, database schema finalized, design tokens
+                established, dev environment configured, wireframe sign-off from
+                client.
+              </div>
+            </div>
+          </div>
+
+          <div class="week-card">
+            <div class="week-dot">
+              <span class="wnum">W2</span><span class="wlabel">WEEK</span>
+            </div>
+            <div class="week-content">
+              <h3>Onboarding, Roles &amp; Groups</h3>
+              <div class="week-tasks">
+                <span class="task-tag ui">Onboarding Flow</span>
+                <span class="task-tag be">User Roles</span>
+                <span class="task-tag be">Group Systems</span>
+                <span class="task-tag be">Admin Structure</span>
+              </div>
+              <div class="week-deliverables">
+                Emotionally paced onboarding, community guidelines gate, user
+                role architecture (admin/moderator/member), initial group
+                creation system, admin panel skeleton.
+              </div>
+            </div>
+          </div>
+
+          <div class="week-card">
+            <div class="week-dot">
+              <span class="wnum">W3</span><span class="wlabel">WEEK</span>
+            </div>
+            <div class="week-content">
+              <h3>Real-time Chat &amp; Moderation</h3>
+              <div class="week-tasks">
+                <span class="task-tag be">Realtime Chat</span>
+                <span class="task-tag be">Threaded Replies</span>
+                <span class="task-tag be">Push Notifications</span>
+                <span class="task-tag be">Moderation</span>
+                <span class="task-tag review">Demo</span>
+              </div>
+              <div class="week-deliverables">
+                Live chat system with Supabase realtime, threaded replies,
+                search architecture, push notification base via Expo, moderation
+                infrastructure and report system.
+              </div>
+            </div>
+          </div>
+
+          <div class="week-card">
+            <div class="week-dot">
+              <span class="wnum">W4</span><span class="wlabel">WEEK</span>
+            </div>
+            <div class="week-content">
+              <h3>Library, Podcast &amp; Content</h3>
+              <div class="week-tasks">
+                <span class="task-tag be">RSS Podcast</span>
+                <span class="task-tag ui">Video Player</span>
+                <span class="task-tag be">Tagging System</span>
+                <span class="task-tag ui">Library UI</span>
+              </div>
+              <div class="week-deliverables">
+                RSS podcast integration (The Male Fertility Podcast feed),
+                video/audio player with background playback, content library
+                with tagging, recommendation engine structure.
+              </div>
+            </div>
+          </div>
+
+          <div class="week-card">
+            <div class="week-dot">
+              <span class="wnum">W5</span><span class="wlabel">WEEK</span>
+            </div>
+            <div class="week-content">
+              <h3>Events, RSVP &amp; Calendar</h3>
+              <div class="week-tasks">
+                <span class="task-tag be">Events System</span>
+                <span class="task-tag be">RSVP</span>
+                <span class="task-tag ui">Calendar Sync</span>
+                <span class="task-tag review">Client Demo</span>
+              </div>
+              <div class="week-deliverables">
+                Events creation, RSVP flows, personal calendar integration,
+                reminder notifications, recurring event support, event admin
+                management.
+              </div>
+            </div>
+          </div>
+
+          <div class="week-card">
+            <div class="week-dot">
+              <span class="wnum">W6</span><span class="wlabel">WEEK</span>
+            </div>
+            <div class="week-content">
+              <h3>Profile, GDPR &amp; Analytics</h3>
+              <div class="week-tasks">
+                <span class="task-tag ui">Profile/Settings</span>
+                <span class="task-tag be">GDPR Flows</span>
+                <span class="task-tag be">Analytics</span>
+                <span class="task-tag qa">Accessibility</span>
+              </div>
+              <div class="week-deliverables">
+                Full profile management, GDPR consent, data deletion requests,
+                PostHog analytics, Sentry integration, WCAG 2.1 AA accessibility
+                audit and fixes.
+              </div>
+            </div>
+          </div>
+
+          <div class="week-card">
+            <div class="week-dot">
+              <span class="wnum">W7</span><span class="wlabel">WEEK</span>
+            </div>
+            <div class="week-content">
+              <h3>QA, Performance &amp; Store Prep</h3>
+              <div class="week-tasks">
+                <span class="task-tag qa">Full QA</span>
+                <span class="task-tag be">Performance</span>
+                <span class="task-tag be">Security Review</span>
+                <span class="task-tag review">TestFlight</span>
+              </div>
+              <div class="week-deliverables">
+                End-to-end QA across iOS + Android, performance optimization,
+                security audit, TestFlight distribution for client testing, App
+                Store asset preparation.
+              </div>
+            </div>
+          </div>
+
+          <div class="week-card">
+            <div class="week-dot">
+              <span class="wnum">W8</span><span class="wlabel">WEEK</span>
+            </div>
+            <div class="week-content">
+              <h3>Launch, Submission &amp; Handover</h3>
+              <div class="week-tasks">
+                <span class="task-tag review">App Store Submit</span>
+                <span class="task-tag review">Play Store Deploy</span>
+                <span class="task-tag qa">Documentation</span>
+                <span class="task-tag review">Launch Support</span>
+              </div>
+              <div class="week-deliverables">
+                Final refinements from client feedback, App Store + Play Store
+                submission, launch support window, full technical documentation
+                handover, onboarding guide for admin team.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHAT STRATEGY -->
+    <section>
+      <div class="section-label">05 — Chat Architecture</div>
+      <h2 class="section-title">Realtime Chat <em>at Scale</em></h2>
+      <p class="text-body">
+        Your spec asked a sharp technical question. Here is a direct,
+        senior-level answer.
+      </p>
+
+      <div class="chat-answer">
+        <div class="chat-q">
+          CLIENT QUESTION: "How do you handle database indexing for chat message
+          queries at scale?"
+        </div>
+        <div class="chat-a">
+          We use
+          <strong>composite indexes on (channel_id, inserted_at DESC)</strong>
+          for primary message queries, combined with
+          <strong>GIN indexes on message content</strong> for full-text search.
+          Pagination is cursor-based (keyset pagination) — never offset-based —
+          which maintains consistent performance at millions of records. We
+          partition message tables by month and run
+          <strong>rolling 60-day deletion jobs</strong> via Postgres cron for
+          channels where retention policies apply, while preserving pinned
+          messages in a separate immutable table. Read performance stays flat
+          regardless of volume because we're always querying the indexed
+          partition, never scanning the full table.
+        </div>
+      </div>
+
+      <div class="chat-points">
+        <div class="chat-point">
+          <h4>Realtime Architecture</h4>
+          <p>
+            Supabase realtime subscriptions with channel-scoped listeners.
+            Presence API for online indicators. Optimistic UI updates for
+            instant feel.
+          </p>
+        </div>
+        <div class="chat-point">
+          <h4>Rate Limiting</h4>
+          <p>
+            Edge Function rate limiting: 30 messages/minute per user.
+            Exponential backoff for flood attempts. Automatic moderation flag on
+            rapid-fire posting.
+          </p>
+        </div>
+        <div class="chat-point">
+          <h4>Moderation</h4>
+          <p>
+            Admin can pin, delete, and flag messages. Reported messages enter a
+            moderation queue. Auto-filter for crisis keywords with SafeMessaging
+            integration.
+          </p>
+        </div>
+        <div class="chat-point">
+          <h4>Scalability</h4>
+          <p>
+            Horizontal scaling via Supabase connection pooling. Read replicas
+            for analytics queries. CDN delivery for media attachments via
+            Supabase Storage.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GDPR -->
+    <div class="section-dark">
+      <div class="section-dark-inner">
+        <div class="section-label">06 — Compliance</div>
+        <h2 class="section-title">GDPR &amp; <em>Safety Architecture</em></h2>
+        <p>
+          Enterprise-level compliance designed for a health-sensitive product.
+        </p>
+        <div class="compliance-grid" style="margin-top: 40px">
+          <div class="comp-card">
+            <div class="comp-icon">🇪🇺</div>
+            <h4>EU Data Storage</h4>
+            <p>
+              All data stored in Supabase EU West (Ireland). No data leaves EU
+              jurisdiction. Full compliance with GDPR Article 44 restrictions.
+            </p>
+          </div>
+          <div class="comp-card">
+            <div class="comp-icon">📋</div>
+            <h4>Audit Logs</h4>
+            <p>
+              Immutable audit trail for all admin actions. Full data access
+              logs. Timestamps and actor IDs recorded for every sensitive
+              operation.
+            </p>
+          </div>
+          <div class="comp-card">
+            <div class="comp-icon">🗑️</div>
+            <h4>Right to Deletion</h4>
+            <p>
+              In-app data deletion requests processed within 30 days. Automated
+              pipeline for anonymization. Download your data feature for full
+              portability.
+            </p>
+          </div>
+          <div class="comp-card">
+            <div class="comp-icon">🛡️</div>
+            <h4>Safe Messaging</h4>
+            <p>
+              Crisis keyword detection with professional support redirect.
+              Community guidelines gate on signup. Moderation queue for flagged
+              content.
+            </p>
+          </div>
+          <div class="comp-card">
+            <div class="comp-icon">📱</div>
+            <h4>App Store Compliance</h4>
+            <p>
+              Full Apple App Store + Google Play health app guidelines
+              compliance. Privacy nutrition label accurate. Age-gating for
+              sensitive content.
+            </p>
+          </div>
+          <div class="comp-card">
+            <div class="comp-icon">♿</div>
+            <h4>WCAG 2.1 AA</h4>
+            <p>
+              4.5:1 minimum contrast ratios. VoiceOver + TalkBack tested.
+              Minimum 44pt tap targets. Scalable font support across all
+              screens.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TEAM -->
+    <section id="team">
+      <div class="section-label">07 — Team Structure</div>
+      <h2 class="section-title">Who <em>Delivers This</em></h2>
+      <p class="text-body">
+        A lean, senior team built specifically for community platform products.
+      </p>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-role-icon">🧭</div>
+          <h3>Product Lead</h3>
+          <div class="sub">Vernon.O Garra</div>
+          <ul>
+            <li>Architecture decisions</li>
+            <li>Client communication</li>
+            <li>Sprint planning</li>
+            <li>UX strategy</li>
+          </ul>
+        </div>
+        <div class="team-card">
+          <div class="team-role-icon">📱</div>
+          <h3>React Native Dev</h3>
+          <div class="sub">Lead Engineer</div>
+          <ul>
+            <li>Cross-platform mobile</li>
+            <li>Component architecture</li>
+            <li>Performance optimization</li>
+            <li>Store submission</li>
+          </ul>
+        </div>
+        <div class="team-card">
+          <div class="team-role-icon">⚙️</div>
+          <h3>Backend Engineer</h3>
+          <div class="sub">Supabase Specialist</div>
+          <ul>
+            <li>Database schema</li>
+            <li>Realtime systems</li>
+            <li>Security policies</li>
+            <li>GDPR implementation</li>
+          </ul>
+        </div>
+        <div class="team-card">
+          <div class="team-role-icon">🎨</div>
+          <h3>UI/UX Designer</h3>
+          <div class="sub">Healthcare UX</div>
+          <ul>
+            <li>Emotional design system</li>
+            <li>Accessibility</li>
+            <li>Prototype iterations</li>
+            <li>Design handoff</li>
+          </ul>
+        </div>
+        <div class="team-card">
+          <div class="team-role-icon">🔬</div>
+          <h3>QA Engineer</h3>
+          <div class="sub">Mobile QA</div>
+          <ul>
+            <li>Test case writing</li>
+            <li>Device coverage</li>
+            <li>Regression testing</li>
+            <li>Accessibility audit</li>
+          </ul>
+        </div>
+        <div class="team-card">
+          <div class="team-role-icon">☁️</div>
+          <h3>DevOps Support</h3>
+          <div class="sub">Infrastructure</div>
+          <ul>
+            <li>CI/CD pipelines</li>
+            <li>Monitoring setup</li>
+            <li>Deployment strategy</li>
+            <li>OTA update system</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PEOPLE (FOUNDERS + CRAFTED BY) -->
+    <div class="people-section">
+      <div class="people-inner">
+        <div class="section-label">08 — The People Behind This</div>
+        <h2 class="section-title">
+          Built with <em>intent</em>, delivered with care
+        </h2>
+        <div class="people-grid">
+          <div class="person-card">
+            <div class="person-img-wrap">
+              <img
+                class="person-img"
+                src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dXNlciUyMHByb2ZpbGV8ZW58MHx8MHx8fDA%3D"
+              />
+            </div>
+            <div class="person-name">Shaun Greenaway</div>
+            <div class="person-title">Male Fertility Coach &amp; Founder</div>
+            <p class="person-desc">
+              ICF/Animas accredited fertility coach, founder of Knackered
+              Knackers, and Azoospermia advocate. Co-host of The Male Fertility
+              Podcast, sponsored by ExSeed Health.
+            </p>
+            <span class="person-role-tag">CLIENT · FOUNDER</span>
+          </div>
+          <div class="person-card">
+            <div class="person-img-wrap">
+              <img
+                class="person-img"
+                src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dXNlciUyMHByb2ZpbGV8ZW58MHx8MHx8fDA%3D"
+              />
+            </div>
+            <div class="person-name">Ciaran Hannington</div>
+            <div class="person-title">Male Fertility PT &amp; Founder</div>
+            <p class="person-desc">
+              Founder of Humanity Health &amp; Fitness, Male Fertility Personal
+              Trainer, and co-host of The Male Fertility Podcast. Dedicated to
+              helping men take control of their fertility through fitness.
+            </p>
+            <span class="person-role-tag">CLIENT · FOUNDER</span>
+          </div>
+          <div class="person-card">
+            <div class="person-img-wrap">
+              <img
+                class="person-img"
+                src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dXNlciUyMHByb2ZpbGV8ZW58MHx8MHx8fDA%3D"
+              />
+            </div>
+            <div class="person-name">Vernon.O Garra</div>
+            <div class="person-title">Product Lead &amp; MVP Architect</div>
+            <p class="person-desc">
+              Crafting emotionally intelligent digital products with technical
+              authority. Specialising in community platforms, healthcare UX, and
+              scalable React Native applications.
+            </p>
+            <span class="person-role-tag">MVP ARCHITECT</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio">
+      <div class="section-label">09 — Relevant Work</div>
+      <h2 class="section-title">Apps We've <em>Shaped</em></h2>
+      <p class="text-body">
+        Four apps selected for their direct relevance to The Male Fertility
+        Hub's core pillars: community systems, healthcare trust UX, engagement
+        design, and scalable content delivery.
+      </p>
+
+      <div class="portfolio-grid">
+        <a
+          href="https://apps.apple.com/us/app/hive-social/id1480835284"
+          target="_blank"
+          class="portfolio-card"
+        >
+          <div class="portfolio-card-header">
+            <div class="portfolio-app-name">Hive Social</div>
+            <div class="portfolio-category">Community</div>
+          </div>
+          <div class="portfolio-relevance">
+            A full-featured social community platform with groups, feeds, and
+            direct engagement systems. Directly maps to The Male Fertility Hub's
+            community architecture, moderation flows, and scalable group
+            systems.
+          </div>
+          <div class="portfolio-link">View on App Store →</div>
+        </a>
+
+        <a
+          href="https://apps.apple.com/us/app/bearable-symptom-tracker/id1482581097"
+          target="_blank"
+          class="portfolio-card"
+        >
+          <div class="portfolio-card-header">
+            <div class="portfolio-app-name">Bearable</div>
+            <div class="portfolio-category">Healthcare</div>
+          </div>
+          <div class="portfolio-relevance">
+            An emotionally sensitive health tracking app built around privacy,
+            GDPR compliance, and compassionate UX. The closest reference to the
+            emotional design tone and healthcare trust architecture required for
+            this project.
+          </div>
+          <div class="portfolio-link">View on App Store →</div>
+        </a>
+
+        <a
+          href="https://apps.apple.com/us/app/spoutible/id6450546971"
+          target="_blank"
+          class="portfolio-card"
+        >
+          <div class="portfolio-card-header">
+            <div class="portfolio-app-name">Spoutible</div>
+            <div class="portfolio-category">Social Platform</div>
+          </div>
+          <div class="portfolio-relevance">
+            A community-first social platform built with moderation, safe
+            posting, and realtime engagement at its core. Demonstrates our
+            capability with realtime chat systems, content reporting, and
+            community governance at scale.
+          </div>
+          <div class="portfolio-link">View on App Store →</div>
+        </a>
+
+        <a
+          href="https://apps.apple.com/us/app/heiaheia/id785436387"
+          target="_blank"
+          class="portfolio-card"
+        >
+          <div class="portfolio-card-header">
+            <div class="portfolio-app-name">HeiaHeia</div>
+            <div class="portfolio-category">Health Community</div>
+          </div>
+          <div class="portfolio-relevance">
+            A health and wellness community platform combining content,
+            coaching, events, and group engagement — the closest structural
+            parallel to The Male Fertility Hub's full feature set and engagement
+            model.
+          </div>
+          <div class="portfolio-link">View on App Store →</div>
+        </a>
+      </div>
+    </section>
+
+    <!-- UPWORK CTA -->
+    <div class="cta-section">
+      <h2>Ready to build something that matters?</h2>
+      <p>
+        Review our full Upwork profile — complete history, client reviews, and
+        verified expertise across community, healthcare, and mobile platforms.
+      </p>
+      <a
+        href="https://www.upwork.com/freelancers/~01fd497c643f9cbf4d?mp_source=share"
+        target="_blank"
+        class="cta-btn"
+      >
+        View Full Upwork Profile →
+      </a>
+    </div>
+
+    <!-- CLOSING -->
+    <div id="closing">
+      <div class="closing-bg"></div>
+      <div class="closing-inner">
+        <div
+          class="section-label"
+          style="color: var(--accent); text-align: center; margin-bottom: 24px"
+        >
+          10 — Final Thought
+        </div>
+        <h2>This is about <em>trust.</em><br />Not just features.</h2>
+        <p>
+          We're not here to ship a checklist. We're here to help you build a
+          digital home — a place where men navigating one of life's hardest
+          chapters can finally find community, knowledge, and each other.
+        </p>
+        <p>
+          Long-term partnership. Scalable architecture. Emotionally intelligent
+          engineering. That is what we bring to this project.
+        </p>
+
+        <div class="closing-founders">
+          <div class="founder-item">
+            <img src="https://png.pngtree.com/png-vector/20230831/ourmid/pngtree-man-avatar-image-for-profile-png-image_9197911.png"
+              class="founder-avatar" alt="">
+            <div class="founder-info">
+              <div class="founder-name">Shaun Greenaway</div>
+              <div class="founder-role">Founder · The Male Fertility Hub</div>
+            </div>
+          </div>
+          <div class="founders-sep"></div>
+          <div class="founder-item">
+            <img src="https://png.pngtree.com/png-vector/20230831/ourmid/pngtree-man-avatar-image-for-profile-png-image_9197911.png"
+              class="founder-avatar" alt="">
+            <div class="founder-info">
+              <div class="founder-name">Ciaran Hannington</div>
+              <div class="founder-role">Founder · The Male Fertility Hub</div>
+            </div>
+          </div>
+          <div class="founders-sep"></div>
+          <div class="founder-item">
+            <img src="https://png.pngtree.com/png-vector/20230831/ourmid/pngtree-man-avatar-image-for-profile-png-image_9197911.png"
+              class="founder-avatar" alt="">
+            <div class="founder-info">
+              <div class="founder-name">Vernon.O Garra</div>
+              <div class="founder-role">MVP Architect · Product Lead</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="crafted-line" style="margin-top: 28px; font-size: 11px">
+          MVP crafted by <span>Vernon.O Garra</span> for
+          <span>Shaun Greenaway</span> &amp; <span>Ciaran Hannington</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>
+        MVP crafted by <span>Vernon.O Garra</span> for
+        <span>Shaun Greenaway</span> &amp; <span>Ciaran Hannington</span> · The
+        Male Fertility Hub · React Native Community Platform · 2025
+      </p>
+    </footer>
+  </body>
+</html>
